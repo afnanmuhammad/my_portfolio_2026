@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Global styles */
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #070a12;
+  color: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070a12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a202c;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6366f1;
+}
+
+/* Gradient Border Button Utility */
+.btn-gradient-border {
+  border: 2px solid transparent;
+  border-radius: 12px;
+  background:
+    linear-gradient(#070a12, #070a12) padding-box,
+    linear-gradient(to right, #6366f1, #a855f7, #ec4899) border-box;
+}
+
+/* Profile image container */
+.profile-image-container {
+  position: relative;
+  border: 6px solid transparent;
+  border-radius: 50%;
+  background:
+    linear-gradient(#1a202c, #1a202c) padding-box,
+    linear-gradient(to right, #6366f1, #a855f7, #ec4899) border-box;
+}
